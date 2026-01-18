@@ -1,0 +1,9 @@
+{
+  "name": "staff-points-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "pg": "^8.11.2"
+  }
+}
